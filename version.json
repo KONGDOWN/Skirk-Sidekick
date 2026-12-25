@@ -1,7 +1,7 @@
 {
-  "versionName": "2.1",
-  "versionCode": 20100,
-  "apkUrl": "https://github.com/KONGDOWN/Skirk-Sidekick/releases/download/v2.1/Skirk-Sidekick-2.1-release.apk",
-  "sha256": "c9e10a95f7fe29a6dc6787284ae880f68081368b703074a1db26dd1ab1499fe3",
-  "notes": "首个正式版：应用内在线更新、桌面图标安全区修复、更新弹窗跟随主题。旧 Debug 版需卸载后安装，数据请先导出。"
+  "versionName": "2.2",
+  "versionCode": 20200,
+  "apkUrl": "https://github.com/KONGDOWN/Skirk-Sidekick/releases/download/v2.2/Skirk-Sidekick-2.2-release.apk",
+  "sha256": "eb8b43fe9a5732a1d99384c1b777adf806f029e8c8f9cd512c2cf9265006d4cf",
+  "notes": "新增10种底部导航样式，设置中可选择，加上液态玻璃与磨砂玻璃共12种，切换即时生效。"
 }
