@@ -1,7 +1,7 @@
 {
-    "versionName":  "2.4",
-    "versionCode":  20400,
-    "apkUrl":  "https://github.com/KONGDOWN/Skirk-Sidekick/releases/download/v2.4/Skirk-Sidekick-2.4-release.apk",
-    "sha256":  "c4b26e852caa1c410a89679b045d3f83aff586375230ee5babc382bfbd4db16e",
-    "notes":  "异常状态补齐：更新弹窗按钮渐变与主题统一，更新检查/扫码登录/Enka/账号同步增加超时失败重试状态，空仓库与单件编辑不再虚构数值。"
+    "versionName":  "2.5",
+    "versionCode":  20500,
+    "apkUrl":  "https://github.com/KONGDOWN/Skirk-Sidekick/releases/download/v2.5/Skirk-Sidekick-2.5-release.apk",
+    "sha256":  "7975bb86868163c2ed7b7e6cffdca349327b5b806496523c080a26df02f2d64a",
+    "notes":  "切页流畅度与计算器修复：底部导航切页不再卡顿，计算器页签切换卡顿帧72%降至0%，单次伤害/队伍DPS/配装对比可真实切换，GOOD导入词条识别修复（重新导入可补回缺失词条）。"
 }
