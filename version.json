@@ -1,7 +1,7 @@
 {
-  "versionName": "2.2",
-  "versionCode": 20200,
-  "apkUrl": "https://github.com/KONGDOWN/Skirk-Sidekick/releases/download/v2.2/Skirk-Sidekick-2.2-release.apk",
-  "sha256": "eb8b43fe9a5732a1d99384c1b777adf806f029e8c8f9cd512c2cf9265006d4cf",
-  "notes": "新增10种底部导航样式，设置中可选择，加上液态玻璃与磨砂玻璃共12种，切换即时生效。"
+    "versionName":  "2.3",
+    "versionCode":  20300,
+    "apkUrl":  "https://github.com/KONGDOWN/Skirk-Sidekick/releases/download/v2.3/Skirk-Sidekick-2.3-release.apk",
+    "sha256":  "3cde8a00d50e99192ae41cc63a8cce7a82ade823152de745798c969c5248d734",
+    "notes":  "全应用走查打磨：修复计算页切主题配色、空队伍报错、导入按钮对比度、图鉴与账号管理浅色配色，评分空状态增加入口。"
 }
